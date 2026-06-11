@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+sounddevice>=0.4.6
+librosa>=0.10.0
+PyQt5>=5.15
+pyqtgraph>=0.13
